@@ -1,0 +1,4 @@
+let nome = prompt("Digite seu nome (até 8 letras):");
+let vetor = nome.slice(0, 8).split('');
+console.log("Letras do nome:");
+console.log(vetor);

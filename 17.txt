@@ -1,0 +1,10 @@
+let vetor = [];
+let pares = [], impares = [];
+for (let i = 0; i < 6; i++) {
+  let num = parseInt(prompt(`Digite o número ${i + 1}:`));
+  vetor.push(num);
+  if (num % 2 === 0) pares.push(num);
+  else impares.push(num);
+}
+console.log("Pares:", pares, "Quantidade:", pares.length);
+console.log("Ímpares:", impares, "Quantidade:", impares.length);

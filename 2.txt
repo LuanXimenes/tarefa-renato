@@ -1,0 +1,2 @@
+let vogais = ['A', 'E', 'I', 'O', 'U', 'Y'];
+console.log("Vogais:", vogais);

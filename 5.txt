@@ -1,0 +1,6 @@
+let vetor = [];
+for (let i = 0; i < 5; i++) {
+  vetor[i] = parseInt(prompt(`Digite o valor ${i + 1}:`));
+}
+console.log("Números ímpares:");
+vetor.forEach(n => { if (n % 2 !== 0) console.log(n); });

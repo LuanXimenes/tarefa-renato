@@ -1,0 +1,6 @@
+let vetor = [];
+for (let i = 0; i < 5; i++) {
+  vetor[i] = parseInt(prompt(`Digite o valor ${i + 1}:`));
+}
+let maior = Math.max(...vetor);
+console.log("Maior valor:", maior);
